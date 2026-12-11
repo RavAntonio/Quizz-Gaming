@@ -1,0 +1,3 @@
+/voice/*.onnx
+/songs/*.mp3
+*.mp4

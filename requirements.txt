@@ -1,0 +1,5 @@
+# Optional YouTube upload support. Generation uses only Python stdlib and FFmpeg.
+google-api-python-client>=2.160.0
+google-auth-oauthlib>=1.2.1
+# Optional local French voice generation.
+piper-tts>=1.2.0

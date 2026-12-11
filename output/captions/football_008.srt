@@ -1,0 +1,37 @@
+1
+00:00:00,000 --> 00:00:02,500
+GUESS THE PLAYER
+Can you identify this football player?
+
+2
+00:00:02,500 --> 00:00:06,280
+CLUE 1
+I won the 2018 FIFA World Cup
+with France.
+
+3
+00:00:06,280 --> 00:00:09,400
+CLUE 2
+I scored in the 2018 final.
+
+4
+00:00:09,400 --> 00:00:12,960
+CLUE 3
+I won the 2022 World Cup
+Golden Boot.
+
+5
+00:00:12,960 --> 00:00:16,300
+CLUE 4
+I began my senior career at
+Monaco.
+
+6
+00:00:16,300 --> 00:00:19,300
+COUNTDOWN
+3     2     1
+
+7
+00:00:19,300 --> 00:00:22,300
+YOUR TURN
+Drop your answer in the comments.

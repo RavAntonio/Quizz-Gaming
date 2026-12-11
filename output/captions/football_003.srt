@@ -1,0 +1,50 @@
+1
+00:00:00,000 --> 00:00:02,500
+GUESS THE PLAYER
+Can you identify this football player?
+
+2
+00:00:02,500 --> 00:00:05,804
+CLUE 1
+I won the 2006 FIFA World Cup.
+
+3
+00:00:05,804 --> 00:00:09,543
+CLUE 2
+I made my professional debut
+for Cannes in 1989.
+
+4
+00:00:09,543 --> 00:00:12,847
+CLUE 3
+I won the Ballon d'Or in 1998.
+
+5
+00:00:12,847 --> 00:00:16,586
+CLUE 4
+I scored twice in the 1998
+World Cup final.
+
+6
+00:00:16,586 --> 00:00:19,586
+COUNTDOWN
+3     2     1
+
+7
+00:00:19,586 --> 00:00:23,586
+THE ANSWER
+Zinedine Zidane
+
+8
+00:00:23,586 --> 00:00:31,500
+ABOUT THIS PLAYER
+Zinedine Zidane won the 1998
+Ballon d'Or and scored twice for
+France in the 1998 World Cup
+final before winning the 2006
+World Cup as a player.
+
+9
+00:00:31,500 --> 00:00:34,500
+YOUR TURN
+Drop your answer in the comments.

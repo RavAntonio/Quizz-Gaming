@@ -1,0 +1,51 @@
+1
+00:00:00,000 --> 00:00:02,500
+GUESS THE PLAYER
+Can you identify this football player?
+
+2
+00:00:02,500 --> 00:00:05,575
+CLUE 1
+I won three FIFA World Cups.
+
+3
+00:00:05,575 --> 00:00:09,084
+CLUE 2
+I won my first World Cup in
+1958.
+
+4
+00:00:09,084 --> 00:00:13,894
+CLUE 3
+I scored more than 1,000 goals
+in my career according to many
+football records.
+
+5
+00:00:13,894 --> 00:00:17,403
+CLUE 4
+I was known as The King of
+Football.
+
+6
+00:00:17,403 --> 00:00:20,403
+COUNTDOWN
+3     2     1
+
+7
+00:00:20,403 --> 00:00:24,403
+THE ANSWER
+Pelé
+
+8
+00:00:24,403 --> 00:00:31,500
+ABOUT THIS PLAYER
+Pelé won the 1958, 1962, and
+1970 World Cups with Brazil and
+became known worldwide as The
+King of Football.
+
+9
+00:00:31,500 --> 00:00:34,500
+YOUR TURN
+Drop your answer in the comments.

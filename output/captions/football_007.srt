@@ -1,0 +1,37 @@
+1
+00:00:00,000 --> 00:00:02,500
+GUESS THE PLAYER
+Can you identify this football player?
+
+2
+00:00:02,500 --> 00:00:05,840
+CLUE 1
+I won the Ballon d'Or in 2002.
+
+3
+00:00:05,840 --> 00:00:09,620
+CLUE 2
+I played for Barcelona, Inter
+Milan, and Real Madrid.
+
+4
+00:00:09,620 --> 00:00:13,400
+CLUE 3
+I won the 2002 FIFA World Cup
+with Brazil.
+
+5
+00:00:13,400 --> 00:00:16,960
+CLUE 4
+I scored two goals in the 2002
+final.
+
+6
+00:00:16,960 --> 00:00:19,960
+COUNTDOWN
+3     2     1
+
+7
+00:00:19,960 --> 00:00:22,960
+YOUR TURN
+Drop your answer in the comments.

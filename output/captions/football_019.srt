@@ -1,0 +1,37 @@
+1
+00:00:00,000 --> 00:00:02,500
+FOOTBALL CHALLENGE
+Can you name the player before the countdown ends?
+
+2
+00:00:02,500 --> 00:00:06,280
+CLUE 1 / 4
+I became the tournament's all-
+time leading scorer in 2014.
+
+3
+00:00:06,280 --> 00:00:09,840
+CLUE 2 / 4
+I won the 2014 World Cup with
+Germany.
+
+4
+00:00:09,840 --> 00:00:12,840
+CLUE 3 / 4
+I played for Bayern Munich.
+
+5
+00:00:12,840 --> 00:00:16,400
+CLUE 4 / 4
+I scored 16 World Cup goals in
+total.
+
+6
+00:00:16,400 --> 00:00:19,400
+COUNTDOWN
+3     2     1
+
+7
+00:00:19,400 --> 00:00:22,400
+YOUR TURN
+Drop your answer in the comments.

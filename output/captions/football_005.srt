@@ -1,0 +1,37 @@
+1
+00:00:00,000 --> 00:00:02,500
+GUESS THE PLAYER
+Can you identify this football player?
+
+2
+00:00:02,500 --> 00:00:05,620
+CLUE 1
+I played for Napoli in Italy.
+
+3
+00:00:05,620 --> 00:00:08,960
+CLUE 2
+I scored the Hand of God goal.
+
+4
+00:00:08,960 --> 00:00:13,400
+CLUE 3
+I also scored the Goal of the
+Century in the same
+tournament.
+
+5
+00:00:13,400 --> 00:00:17,180
+CLUE 4
+I won the 1986 FIFA World Cup
+with Argentina.
+
+6
+00:00:17,180 --> 00:00:20,180
+COUNTDOWN
+3     2     1
+
+7
+00:00:20,180 --> 00:00:23,180
+YOUR TURN
+Drop your answer in the comments.

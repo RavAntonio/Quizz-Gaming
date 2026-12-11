@@ -1,0 +1,38 @@
+1
+00:00:00,000 --> 00:00:02,500
+GUESS THE PLAYER
+Can you identify this football player?
+
+2
+00:00:02,500 --> 00:00:06,280
+CLUE 1
+I won the 2010 FIFA World Cup
+with Spain.
+
+3
+00:00:06,280 --> 00:00:10,060
+CLUE 2
+I scored the winning goal in
+the 2010 final.
+
+4
+00:00:10,060 --> 00:00:13,620
+CLUE 3
+I made my Barcelona first-team
+debut in 2002.
+
+5
+00:00:13,620 --> 00:00:17,840
+CLUE 4
+I scored the goal that sent
+Spain to the 2010 final.
+
+6
+00:00:17,840 --> 00:00:20,840
+COUNTDOWN
+3     2     1
+
+7
+00:00:20,840 --> 00:00:23,840
+YOUR TURN
+Drop your answer in the comments.

@@ -1,0 +1,35 @@
+1
+00:00:00,000 --> 00:00:02,500
+GUESS THE PLAYER
+Can you identify this football player?
+
+2
+00:00:02,500 --> 00:00:05,620
+CLUE 1 / 4
+I won the 2004 Ballon d'Or.
+
+3
+00:00:05,620 --> 00:00:09,400
+CLUE 2 / 4
+I won the 2003 Champions
+League with AC Milan.
+
+4
+00:00:09,400 --> 00:00:12,400
+CLUE 3 / 4
+I was born in Ukraine.
+
+5
+00:00:12,400 --> 00:00:15,400
+CLUE 4 / 4
+I was nicknamed Sheva.
+
+6
+00:00:15,400 --> 00:00:18,400
+COUNTDOWN
+3     2     1
+
+7
+00:00:18,400 --> 00:00:21,400
+YOUR TURN
+Drop your answer in the comments.

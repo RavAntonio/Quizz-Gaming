@@ -1,0 +1,53 @@
+1
+00:00:00,000 --> 00:00:02,500
+GUESS THE PLAYER
+Can you identify this football player?
+
+2
+00:00:02,500 --> 00:00:06,500
+CLUE 1
+I made my senior debut for
+Sporting CP in 2002.
+
+3
+00:00:06,500 --> 00:00:10,060
+CLUE 2
+I won five Ballon d'Or awards
+by 2017.
+
+4
+00:00:10,060 --> 00:00:13,840
+CLUE 3
+I captained Portugal to the
+UEFA EURO 2016 title.
+
+5
+00:00:13,840 --> 00:00:18,060
+CLUE 4
+I scored 60 goals for Real
+Madrid in the 2014-15 season.
+
+6
+00:00:18,060 --> 00:00:21,060
+COUNTDOWN
+3     2     1
+
+7
+00:00:21,060 --> 00:00:25,060
+THE ANSWER
+Cristiano Ronaldo
+
+8
+00:00:25,060 --> 00:00:33,060
+ABOUT THIS PLAYER
+Cristiano Ronaldo won five
+Ballon d'Or awards by 2017,
+debuted for Sporting CP in 2002,
+scored 60 goals for Real Madrid
+in 2014-15, and captained
+Portugal at EURO 2016.
+
+9
+00:00:33,060 --> 00:00:36,060
+YOUR TURN
+Drop your answer in the comments.

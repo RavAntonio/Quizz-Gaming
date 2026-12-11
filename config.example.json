@@ -1,0 +1,22 @@
+{
+  "content_mode": "football_player_guess",
+  "content_file": "content.json",
+  "outputdir": "output",
+  "assetsdir": "assets",
+  "daily_videos": 3,
+  "language": "en-US",
+  "voice_enabled": false,
+  "voice_provider": "piper",
+  "voice_model": "assets/voice/en_US-ryan-high.onnx",
+  "voice_length_scale": 0.9,
+  "voice_sentence_silence": 0.15,
+  "music_enabled": true,
+  "songsdir": "assets/songs",
+  "music_volume": 0.25,
+  "upload_enabled": false,
+  "privacy_status": "private",
+  "schedule_enabled": false,
+  "schedule_start_hour_utc": 12,
+  "schedule_interval_hours": 4,
+  "youtube_category_id": "20"
+}

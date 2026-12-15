@@ -2,6 +2,17 @@
 
 Local generator for American English football player guessing Shorts. It does not download VODs or creator clips. Without a football asset, FFmpeg creates an animated fallback background. Piper voice and YouTube upload are optional.
 
+The code is split into focused modules under `quizmaker/`:
+
+- `content.py` validates quiz data and manages the used-question archive.
+- `timeline.py` builds timed scenes and subtitle files.
+- `render.py` assembles video scenes and audio with FFmpeg.
+- `voice.py` generates and fits optional Piper narration.
+- `youtube.py` builds metadata and handles optional uploads.
+- `cli.py` coordinates a generation run; `models.py` holds shared defaults and types.
+
+`quiz_pipeline.py` remains available as a backwards-compatible entry point; new runs can use `python -m quizmaker`.
+
 ## Installation
 
 ```bash
@@ -19,10 +30,10 @@ Each video opens with “Guess the football player”, shows four clues one at a
 ## Commandes
 
 ```bash
-python quiz_pipeline.py --validate-content
-python quiz_pipeline.py --generate-only --count 1
-python quiz_pipeline.py --dry-run --count 3
-python quiz_pipeline.py --upload --count 1
+python -m quizmaker --validate-content
+python -m quizmaker --generate-only --count 1
+python -m quizmaker --dry-run --count 3
+python -m quizmaker --upload --count 1
 python -m unittest discover -v
 ```
 
